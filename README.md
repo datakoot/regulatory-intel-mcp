@@ -1,5 +1,7 @@
 # Regulatory Intel MCP — by Datakoot
 
+[![datakoot/regulatory-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/regulatory-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/regulatory-intel-mcp)
+
 The US Federal Register for AI agents — as MCP tools your agent can call mid-task to search and track federal rules, notices and executive orders. No API keys.
 
 ## Tools
